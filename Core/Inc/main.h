@@ -61,12 +61,10 @@ void Error_Handler(void);
 /* Private defines -----------------------------------------------------------*/
 #define BATT_SENSE_ADC_Pin GPIO_PIN_0
 #define BATT_SENSE_ADC_GPIO_Port GPIOC
-#define PMB_CONTROL_Pin GPIO_PIN_1
-#define PMB_CONTROL_GPIO_Port GPIOC
-#define AUX_2_Pin GPIO_PIN_2
-#define AUX_2_GPIO_Port GPIOC
 #define AUX_1_Pin GPIO_PIN_3
 #define AUX_1_GPIO_Port GPIOC
+#define BUZZER_PWM_Pin GPIO_PIN_0
+#define BUZZER_PWM_GPIO_Port GPIOA
 #define RADIO_UART_TX_Pin GPIO_PIN_2
 #define RADIO_UART_TX_GPIO_Port GPIOA
 #define RADIO_UART_RX_Pin GPIO_PIN_3
@@ -81,7 +79,7 @@ void Error_Handler(void);
 #define IMU_SPI_MOSI_GPIO_Port GPIOA
 #define MAG_CS_Pin GPIO_PIN_4
 #define MAG_CS_GPIO_Port GPIOC
-#define SPI_FLASH_SCK_Pin GPIO_PIN_13
+#define SPI_FLASH_SCK_Pin GPIO_PIN_10
 #define SPI_FLASH_SCK_GPIO_Port GPIOB
 #define SPI_FLASH_MISO_Pin GPIO_PIN_14
 #define SPI_FLASH_MISO_GPIO_Port GPIOB
@@ -93,8 +91,8 @@ void Error_Handler(void);
 #define LED_2_GPIO_Port GPIOD
 #define LED_3_Pin GPIO_PIN_15
 #define LED_3_GPIO_Port GPIOD
-#define DEBUG_UART_TX_Pin GPIO_PIN_6
-#define DEBUG_UART_TX_GPIO_Port GPIOC
+#define SPIRO_Pin GPIO_PIN_6
+#define SPIRO_GPIO_Port GPIOC
 #define DEBUG_UART_RX_Pin GPIO_PIN_7
 #define DEBUG_UART_RX_GPIO_Port GPIOC
 #define LAUNCH_Pin GPIO_PIN_8
@@ -103,8 +101,8 @@ void Error_Handler(void);
 #define GPS_UART_TX_GPIO_Port GPIOA
 #define GPS_UART_RX_Pin GPIO_PIN_10
 #define GPS_UART_RX_GPIO_Port GPIOA
-#define BUZZER_PWM_Pin GPIO_PIN_15
-#define BUZZER_PWM_GPIO_Port GPIOA
+#define DEBUG_UART_TX_Pin GPIO_PIN_11
+#define DEBUG_UART_TX_GPIO_Port GPIOA
 #define BARO_SPI_SCK_Pin GPIO_PIN_10
 #define BARO_SPI_SCK_GPIO_Port GPIOC
 #define BARO_SPI_MISO_Pin GPIO_PIN_11
@@ -117,6 +115,7 @@ void Error_Handler(void);
 #define MEM_WP_GPIO_Port GPIOB
 #define SPI_FLASH_CS_Pin GPIO_PIN_7
 #define SPI_FLASH_CS_GPIO_Port GPIOB
+
 /* USER CODE BEGIN Private defines */
 
 /* USER CODE END Private defines */
